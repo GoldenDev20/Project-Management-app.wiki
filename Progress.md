@@ -69,7 +69,7 @@ Deploy the frontend to a platform like Vercel or Netlify.
 ***
 
 
-# What We’ve Completed So Far (21/2/25)
+# Completed Today (21/2/25)
 ##  1. Backend Setup:
 
 * Created the folder structure for the backend.
