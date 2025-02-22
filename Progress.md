@@ -1,8 +1,8 @@
 In this page i will use this as a way to track what has been done and what needs doing, as this is project management software i thought it would be ironic to use other software to project manage this software
 
 ***
-22/2/25
-# Completed Today
+
+# Completed Today (22/2/25)
 ## 1. Tailwind CSS Integration:
 
  * Installed Tailwind CSS v4 and its dependencies.
@@ -68,8 +68,8 @@ Deploy the frontend to a platform like Vercel or Netlify.
 
 ***
 
-21/2/25
-# What We’ve Completed So Far
+
+# What We’ve Completed So Far (21/2/25)
 ##  1. Backend Setup:
 
 * Created the folder structure for the backend.
