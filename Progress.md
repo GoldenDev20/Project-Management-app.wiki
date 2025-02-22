@@ -68,7 +68,7 @@ In this page i will use this as a way to track what has been done and what needs
 ***
 
 
-# Completed Today (21/2/25)
+# **Completed Today (21/2/25)**
 ##  1. Backend Setup:
 
 * Created the folder structure for the backend.
