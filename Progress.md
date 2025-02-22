@@ -1,8 +1,7 @@
 In this page i will use this as a way to track what has been done and what needs doing, as this is project management software i thought it would be ironic to use other software to project manage this software
 
 ***
-
-# Completed Today (22/2/25)
+# **Completed Today (22/2/25**)
 ## 1. Tailwind CSS Integration:
 
  * Installed Tailwind CSS v4 and its dependencies.
@@ -23,46 +22,46 @@ In this page i will use this as a way to track what has been done and what needs
 
  * Resolved module-related errors (e.g., ES module vs. CommonJS).
 
-What’s Left to Do
-Organize Project Structure:
+# What’s Left to Do
+## 1. Organize Project Structure:
 
-Create folders for components, pages, and utilities.
+ * Create folders for components, pages, and utilities.
 
-Move existing files into their respective folders.
+ * Move existing files into their respective folders.
 
-Add Pages:
+## 2. Add Pages:
 
-Create Login, Register, and Dashboard pages.
+ * Create Login, Register, and Dashboard pages.
 
-Add forms and functionality for user authentication.
+ * Add forms and functionality for user authentication.
 
-Set Up Routing:
+## 3. Set Up Routing:
 
-Install and configure React Router v6.
+ * Install and configure React Router v6.
 
-Define routes for the application.
+ * Define routes for the application.
 
-Connect to Backend:
+## 4. Connect to Backend:
 
-Set up API calls to the backend for user authentication and data fetching.
+ * Set up API calls to the backend for user authentication and data fetching.
 
-Integrate JWT for secure user sessions.
+ * Integrate JWT for secure user sessions.
 
-Enhance UI:
+## 5. Enhance UI:
 
-Add more Tailwind CSS components (e.g., cards, modals, buttons).
+ * Add more Tailwind CSS components (e.g., cards, modals, buttons).
 
-Implement dark mode support.
+ * Implement dark mode support.
 
-Write Tests:
+## 6. Write Tests:
 
-Add unit and integration tests for components and pages.
+ * Add unit and integration tests for components and pages.
 
-Deploy:
+## 7. Deploy:
 
-Prepare the application for deployment (e.g., build the project).
+ * Prepare the application for deployment (e.g., build the project).
 
-Deploy the frontend to a platform like Vercel or Netlify.
+* Deploy the frontend to a platform like Vercel or Netlify.
 
 
 
